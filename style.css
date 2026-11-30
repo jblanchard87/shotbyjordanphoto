@@ -70,8 +70,9 @@ a{color:inherit}
 .flyer .url{font:12px 'Barlow';color:#fff;padding:2px 8px 6px;letter-spacing:.04em}
 .home-copy{max-width:590px;margin:14px auto 0;color:var(--plum);font-family:'Poppins',sans-serif;font-weight:800;font-size:16.5px;line-height:1.32}
 .home-copy p{margin-bottom:6px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:900px;margin:0 auto;padding:16px 20px 60px}
-.grid3 img{width:100%;aspect-ratio:262/388;object-fit:cover}
+.grid3{columns:3;column-gap:4px;max-width:900px;margin:0 auto;padding:16px 20px 60px}
+.grid3 figure{margin:0 0 4px;break-inside:avoid}
+.grid3 img{width:100%;height:auto;display:block}
 /* book */
 .book{background:var(--char2);max-width:1100px;margin:0 auto;padding:30px 40px 50px;text-align:center}
 .book h1{font-family:'Playfair Display',serif;font-weight:900;color:var(--pink);font-size:clamp(38px,5vw,60px);line-height:1.15}
@@ -154,7 +155,7 @@ a{color:inherit}
  .bio-card{padding:22px 22px;margin:24px 14px}
  .form-box{padding:30px 20px}
  .form-box button{width:100%;margin:20px 0 0}
- .grid3{grid-template-columns:repeat(2,1fr);padding:12px 8px 40px}
+ .grid3{columns:2;padding:12px 8px 40px}
  .svc-grid,.bd-pk{grid-template-columns:1fr}
  .book{padding:24px 18px 40px}
  .collage{grid-template-columns:repeat(3,1fr)}
@@ -164,6 +165,9 @@ a{color:inherit}
  .masonry{columns:1}
  .mat-head h1{font-size:40px}
  .nav-li-hide{display:none}
+}
+@media (max-width:560px){
+ .grid3{columns:1;padding:12px 8px 40px}
 }
 
 .site-header.light{background:linear-gradient(var(--blush2),var(--blush) 85%)}
