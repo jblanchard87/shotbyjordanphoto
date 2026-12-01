@@ -54,12 +54,17 @@ a{color:inherit}
 .home-lead h1{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(28px,4.5vw,46px);color:var(--plum);letter-spacing:.04em;line-height:1.15}
 .home-lead p{font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:clamp(16px,2.2vw,22px);color:var(--plum);margin-top:8px;line-height:1.35}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.pricing-guide{background:#000;padding:28px 16px 36px;text-align:center}
-.pricing-guide .guide-frame{max-width:900px;width:100%;margin:0 auto}
-.pricing-guide .guide-frame picture,.pricing-guide .guide-frame img{display:block;width:100%;height:auto;max-width:900px;margin:0 auto}
-.pricing-guide .guide-cta{margin:24px 0 0}
-.pricing-guide .btn{background:var(--pink);color:#000;font-weight:400;font-size:18px;padding:12px 28px}
-.pricing-guide .btn:hover{background:var(--pink-dk);color:#fff}
+/* Pricing flyer cards sit where Nicki's package flyer sits: centered in the page band, ~590px */
+.guide-frame{max-width:590px;width:100%;margin:0 auto}
+.guide-frame picture,.guide-frame img{display:block;width:100%;height:auto;margin:0 auto}
+.guide-cta{margin:22px 0 18px;text-align:center}
+.forest .guide-cta .btn{background:#000;color:#fff;font-weight:400;font-size:18px;padding:12px 28px}
+.forest .guide-cta .btn:hover{background:var(--char2);color:#fff}
+.wedding-page{background:var(--char)}
+.wedding-page .guide-frame{margin:28px auto 0;width:calc(100% - 32px);max-width:590px;padding:0}
+.wedding-page .guide-cta{padding:0 16px}
+.wedding-page .guide-cta .btn{background:var(--pink);color:#000;font-weight:400;font-size:18px;padding:12px 28px}
+.wedding-page .guide-cta .btn:hover{background:var(--pink-dk);color:#fff}
 
 .flyer{max-width:590px;margin:0 auto;background:var(--plum);color:var(--blush);font-family:'Barlow',sans-serif;border:1px solid var(--plum-deep)}
 .flyer .top{position:relative;height:236px}
