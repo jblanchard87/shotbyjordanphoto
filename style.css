@@ -61,7 +61,7 @@ a{color:inherit}
 .forest .guide-cta .btn{background:#000;color:#fff;font-weight:400;font-size:18px;padding:12px 28px}
 .forest .guide-cta .btn:hover{background:var(--char2);color:#fff}
 .wedding-page{background:var(--char)}
-.wedding-page .guide-frame{margin:28px auto 0;width:calc(100% - 32px);max-width:590px;padding:0}
+.wedding-page .guide-frame{margin:40px auto 0;width:calc(100% - 32px);max-width:690px;padding:0}
 .wedding-page .guide-cta{padding:0 16px}
 .wedding-page .guide-cta .btn{background:var(--pink);color:#000;font-weight:400;font-size:18px;padding:12px 28px}
 .wedding-page .guide-cta .btn:hover{background:var(--pink-dk);color:#fff}
@@ -242,8 +242,8 @@ a{color:inherit}
 }
 
 /* Jordan's wedding collage banner — full width, never cropped */
-.wedding-banner{width:100%;max-width:none;margin:0;padding:0;background:#161616;line-height:0}
-.wedding-banner picture,.wedding-banner img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+.wedding-banner{width:100%;margin:0;padding:0;background:var(--char);line-height:0}
+.wedding-banner picture,.wedding-banner img{display:block;width:100%;max-width:960px;height:auto;margin:0 auto;object-fit:contain;object-position:center}
 
 /* Boudoir page hero + gallery — these images are used only here */
 .bd-hero{width:100%;background:#161616;line-height:0;margin:8px 0 10px}
@@ -387,3 +387,41 @@ a{color:inherit}
 
 .pix-cta{margin:12px 0 8px}
 .pix-cta .btn{font-size:16px;padding:12px 22px}
+
+/* Weddings page: sizes measured from Nicki's /weddings-1 at 1440px */
+.wedding-page .married{max-width:912px;grid-template-columns:1fr 363px;gap:30px;margin:40px auto 0;padding:0}
+.wedding-page .married h2{font-size:57px;color:var(--pink);margin:0 0 8px 0;line-height:1}
+.wedding-page .married .copy{font-size:14px;line-height:1.4}
+.wedding-page .married img{width:363px;height:464px;object-fit:cover;object-position:center 30%}
+.wedding-page .strip{max-width:980px;gap:10px;margin:36px auto 0;padding:0 16px}
+.wedding-page .strip img{height:472px;object-fit:cover}
+.wedding-page .retainer{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:24px;color:var(--pink-lt);padding:24px 20px 80px;line-height:1.35}
+@media (max-width:900px){
+  .wedding-page .married{grid-template-columns:1fr;max-width:690px;gap:22px}
+  .wedding-page .married h2{text-align:center;font-size:48px}
+  .wedding-page .married img{width:100%;height:auto;max-height:none;aspect-ratio:363/464}
+}
+@media (max-width:700px){
+  /* Nicki keeps a 3-up strip on mobile; don't collapse to one column */
+  .wedding-banner{padding:0 12px}
+  .wedding-page .strip{grid-template-columns:repeat(3,1fr);gap:6px;padding:0 16px}
+  .wedding-page .strip img{height:28vw;max-height:180px;min-height:110px}
+  .wedding-page .retainer{font-size:18px;padding:18px 20px 48px}
+  .wedding-page .guide-frame{margin:24px auto 0}
+  .wedding-page .married{padding:0 16px}
+  .wedding-page .married h2{font-size:42px}
+}
+
+/* On the weddings page, desktop socials sit under the collage like Nicki's */
+.wedding-mid-socials{display:flex;justify-content:center;align-items:center;gap:16px;padding:18px 0 10px}
+.wedding-mid-socials a{width:22px;height:22px;display:block}
+.wedding-mid-socials svg{width:22px;height:22px;fill:var(--blush)}
+.wedding-page .guide-frame{margin-top:20px}
+@media (min-width:701px){
+  .page-weddings .site-header .socials{display:none}
+  .page-weddings .site-header{padding:52px 20px 6px}
+  .page-weddings .nav{margin-top:24px;padding-bottom:16px}
+}
+@media (max-width:700px){
+  .wedding-mid-socials{display:none}
+}
