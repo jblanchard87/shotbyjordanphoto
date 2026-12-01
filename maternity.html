@@ -25,4 +25,46 @@
 <p class="retainer">Bumps, growing families, and that almost-here feeling. Fun, relaxed, and a little creative maternity sessions in DeRidder, Louisiana. Sessions use my regular portrait packages: Mini $125, Classic $250, and Signature $450. <a href="https://matriarcheffect.pixieset.com/booking/" target="_blank" rel="noopener">Book a session</a></p></section></main>
 <footer class="site-footer"><div class="f-name">Shot by Jordan Creative Photography</div>
 DeRidder, Louisiana (private studio, by appointment only)<br>(337) 396-5580 &middot; <a href="mailto:shotbyjordan@outlook.com">shotbyjordan@outlook.com</a><br>Saturday 10 AM&ndash;6 PM &middot; Sunday 1 PM&ndash;6 PM (by appointment)<br><br>&copy; 2026 Shot by Jordan Creative Photography</footer>
+<aside class="chat-bubble" id="chat-bubble">
+  <div class="chat-bubble-panel" id="chat-bubble-panel" role="dialog" aria-labelledby="chat-bubble-title" aria-modal="true" hidden>
+    <button type="button" class="chat-bubble-close" id="chat-bubble-close" aria-label="Close message options">&times;</button>
+    <p class="chat-bubble-lead" id="chat-bubble-title">Have a date or a session in mind? I&rsquo;d love to hear from you.</p>
+    <a class="chat-bubble-link" href="https://m.me/Babecaveshotbyjordan" target="_blank" rel="noopener">Message on Facebook</a>
+    <a class="chat-bubble-link" href="sms:+13373965580">Text Jordan</a>
+    <a class="chat-bubble-link" href="https://matriarcheffect.mypixieset.com/contact/" target="_blank" rel="noopener">Contact form</a>
+  </div>
+  <button type="button" class="chat-bubble-btn" id="chat-bubble-btn" aria-label="Send Jordan a message" aria-expanded="false" aria-controls="chat-bubble-panel">
+    <span class="chat-bubble-sparkle" aria-hidden="true"></span>
+    <span class="chat-bubble-sparkle chat-bubble-sparkle-2" aria-hidden="true"></span>
+    <svg class="chat-bubble-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="#fff" d="M3 4.5A2.5 2.5 0 0 1 5.5 2h13A2.5 2.5 0 0 1 21 4.5v9A2.5 2.5 0 0 1 18.5 16H9l-4.2 3.15c-.7.53-1.8.03-1.8-.8V4.5z"/><circle cx="8.2" cy="9.4" r="1.2" fill="#111"/><circle cx="12" cy="9.4" r="1.2" fill="#111"/><circle cx="15.8" cy="9.4" r="1.2" fill="#111"/></svg>
+  </button>
+</aside>
+<script>
+(function(){
+  var root=document.getElementById('chat-bubble');
+  if(!root) return;
+  var btn=document.getElementById('chat-bubble-btn');
+  var panel=document.getElementById('chat-bubble-panel');
+  var closer=document.getElementById('chat-bubble-close');
+  function isOpen(){ return !panel.hasAttribute('hidden'); }
+  function open(){
+    panel.removeAttribute('hidden');
+    btn.setAttribute('aria-expanded','true');
+    root.classList.add('is-open');
+    closer.focus();
+  }
+  function shut(){
+    if(!isOpen()) return;
+    panel.setAttribute('hidden','');
+    btn.setAttribute('aria-expanded','false');
+    root.classList.remove('is-open');
+    btn.focus();
+  }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); isOpen()?shut():open(); });
+  closer.addEventListener('click', function(e){ e.stopPropagation(); shut(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') shut(); });
+  document.addEventListener('click', function(e){ if(!root.contains(e.target)) shut(); });
+})();
+</script>
+
 </body></html>

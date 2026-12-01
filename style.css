@@ -6,7 +6,7 @@ body{background:var(--char);color:#fff;font-family:'Josefin Sans',sans-serif;fon
 img{display:block;max-width:100%}
 a{color:inherit}
 /* header */
-.site-header{background:linear-gradient(var(--pink-top),var(--pink) 85%);padding:28px 20px 0;text-align:center;position:relative}
+.site-header{background:linear-gradient(var(--pink-top),var(--pink) 85%);padding:28px 20px 0;text-align:center;position:relative;z-index:90}
 .site-header .logo{width:245px;margin:0 auto}
 .nav{display:flex;justify-content:center;flex-wrap:wrap;gap:0 28px;max-width:1240px;margin:16px auto 0;padding:0 0 10px;border-bottom:1px solid rgba(0,0,0,.35);list-style:none}
 .nav>li{position:relative}
@@ -153,7 +153,7 @@ a{color:inherit}
 .bd-pk div{background:var(--mauve-dk);padding:18px 20px}
 .bd-pk h3{font-family:'Playfair Display';font-style:italic;font-size:22px}
 .bd-pk .meta{font-family:'Barlow';font-size:19px;margin:6px 0}
-.site-footer{background:var(--char);border-top:1px solid #333;padding:40px 20px 60px;text-align:center;font-size:14px;color:#999}
+.site-footer{background:var(--char);border-top:1px solid #333;padding:40px 20px 100px;text-align:center;font-size:14px;color:#999}
 .site-footer .f-name{font-family:'Playfair Display';font-style:italic;color:var(--pink-lt);font-size:20px;margin-bottom:8px}
 /* responsive */
 @media (max-width:900px){
@@ -424,4 +424,198 @@ a{color:inherit}
 }
 @media (max-width:700px){
   .wedding-mid-socials{display:none}
+}
+
+/* Site-wide message bubble: pink + silver-chrome glitter (CSS only) */
+.chat-bubble{
+  position:fixed;
+  right:max(16px, env(safe-area-inset-right));
+  bottom:max(16px, env(safe-area-inset-bottom));
+  z-index:80;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:10px;
+  font-family:'Josefin Sans',sans-serif;
+  pointer-events:none;
+}
+.chat-bubble-btn,
+.chat-bubble-panel,
+.chat-bubble-close{pointer-events:auto}
+.chat-bubble-btn{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.65);
+  padding:0;
+  cursor:pointer;
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  background:
+    radial-gradient(circle at 28% 22%, rgba(255,255,255,.95) 0 7%, transparent 20%),
+    radial-gradient(circle at 78% 74%, rgba(255,255,255,.28) 0 8%, transparent 22%),
+    linear-gradient(150deg,
+      #fff 0%,
+      #FFD6E6 10%,
+      #FF8DB9 22%,
+      #FF5E9C 38%,
+      #f4f5f7 50%,
+      #ffffff 56%,
+      #FF8DB9 68%,
+      #E0447F 84%,
+      #BF7E8F 100%);
+  background-size:100% 100%,100% 100%,220% 220%;
+  background-position:0 0,0 0,0% 50%;
+  box-shadow:
+    0 6px 18px rgba(0,0,0,.35),
+    0 0 0 1px rgba(191,126,143,.35),
+    inset 0 1px 2px rgba(255,255,255,.85),
+    inset 0 -3px 6px rgba(80,40,55,.25);
+  animation:chat-chrome-shift 7s ease-in-out infinite;
+}
+.chat-bubble-btn:hover,
+.chat-bubble-btn:focus-visible{
+  outline:2px solid #fff;
+  outline-offset:3px;
+}
+.chat-bubble-btn::before{
+  content:"";
+  position:absolute;
+  inset:-40% -60%;
+  background:linear-gradient(115deg,
+    transparent 0 38%,
+    rgba(255,255,255,.05) 42%,
+    rgba(255,255,255,.85) 50%,
+    rgba(200,205,212,.55) 56%,
+    transparent 68%);
+  animation:chat-shimmer 4.5s ease-in-out infinite;
+  pointer-events:none;
+  z-index:1;
+}
+.chat-bubble-sparkle,
+.chat-bubble-sparkle-2{
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  pointer-events:none;
+  z-index:2;
+  background-image:
+    radial-gradient(1.2px 1.2px at 18% 28%, #fff 99%, transparent),
+    radial-gradient(1.6px 1.6px at 70% 18%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 42% 72%, #f8f8fa 99%, transparent),
+    radial-gradient(1.4px 1.4px at 84% 62%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 30% 52%, #ffe6f0 99%, transparent),
+    radial-gradient(1.2px 1.2px at 58% 40%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 12% 78%, #e8eaed 99%, transparent),
+    radial-gradient(1.5px 1.5px at 88% 32%, #fff 99%, transparent),
+    radial-gradient(.9px .9px at 50% 12%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 64% 84%, #FFD6E6 99%, transparent);
+  animation:chat-twinkle 2.4s ease-in-out infinite;
+}
+.chat-bubble-sparkle-2{
+  background-image:
+    radial-gradient(1px 1px at 24% 16%, #fff 99%, transparent),
+    radial-gradient(1.3px 1.3px at 76% 48%, #fff 99%, transparent),
+    radial-gradient(.9px .9px at 46% 58%, #f4f5f7 99%, transparent),
+    radial-gradient(1.2px 1.2px at 10% 48%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 92% 78%, #FFD6E6 99%, transparent),
+    radial-gradient(1.1px 1.1px at 36% 88%, #fff 99%, transparent);
+  animation:chat-twinkle 3.1s ease-in-out .7s infinite;
+}
+.chat-bubble-icon{
+  position:relative;
+  z-index:3;
+  display:block;
+  margin:0 auto;
+  filter:drop-shadow(0 1px 1px rgba(0,0,0,.45)) drop-shadow(0 0 1px rgba(0,0,0,.25));
+}
+@keyframes chat-shimmer{
+  0%{transform:translateX(-25%) rotate(8deg);opacity:.55}
+  50%{transform:translateX(25%) rotate(8deg);opacity:1}
+  100%{transform:translateX(-25%) rotate(8deg);opacity:.55}
+}
+@keyframes chat-chrome-shift{
+  0%,100%{background-position:0 0,0 0,0% 50%}
+  50%{background-position:0 0,0 0,80% 50%}
+}
+@keyframes chat-twinkle{
+  0%,100%{opacity:.45}
+  40%{opacity:1}
+  70%{opacity:.6}
+}
+@media (prefers-reduced-motion:reduce){
+  .chat-bubble-btn,
+  .chat-bubble-btn::before,
+  .chat-bubble-sparkle,
+  .chat-bubble-sparkle-2{animation:none}
+  .chat-bubble-btn{background-position:0 0,0 0,30% 50%}
+  .chat-bubble-sparkle,
+  .chat-bubble-sparkle-2{opacity:.85}
+}
+
+.chat-bubble-panel{
+  width:min(280px, calc(100vw - 40px));
+  background:#111;
+  color:var(--blush2);
+  border:1px solid var(--pink);
+  border-radius:14px;
+  padding:16px 14px 14px;
+  box-shadow:0 10px 28px rgba(0,0,0,.45);
+  text-align:left;
+  position:relative;
+}
+.chat-bubble-panel[hidden]{display:none}
+.chat-bubble-close{
+  position:absolute;
+  top:6px;
+  right:8px;
+  width:32px;
+  height:32px;
+  border:0;
+  background:transparent;
+  color:#fff;
+  font-size:24px;
+  line-height:1;
+  cursor:pointer;
+  padding:0;
+}
+.chat-bubble-close:hover,
+.chat-bubble-close:focus-visible{color:var(--pink-lt);outline:2px solid var(--pink-lt);outline-offset:2px}
+.chat-bubble-lead{
+  font-size:15px;
+  font-weight:400;
+  color:var(--blush);
+  line-height:1.4;
+  margin:0 28px 12px 0;
+}
+.chat-bubble-link{
+  display:block;
+  text-align:center;
+  text-decoration:none;
+  color:#111;
+  background:var(--pink);
+  font-size:14px;
+  font-weight:400;
+  padding:10px 12px;
+  border-radius:8px;
+  margin:0 0 8px;
+}
+.chat-bubble-link:last-child{margin-bottom:0}
+.chat-bubble-link:hover,
+.chat-bubble-link:focus-visible{
+  background:var(--pink-lt);
+  color:#000;
+  outline:2px solid #fff;
+  outline-offset:2px;
+}
+
+@media (max-width:700px){
+  /* Lift the bubble so it does not sit on centered Book buttons in the first screen */
+  .chat-bubble{
+    right:max(12px, env(safe-area-inset-right));
+    bottom:max(96px, calc(env(safe-area-inset-bottom) + 80px));
+  }
+  .chat-bubble-btn{width:56px;height:56px}
+  .chat-bubble-icon{width:26px;height:26px}
 }

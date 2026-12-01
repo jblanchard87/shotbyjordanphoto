@@ -23,4 +23,46 @@
 <main><section class="text-page"><h1>Photography FAQ for DeRidder, LA</h1><p class="lede">Everything you want to know about booking a photo session in DeRidder, Louisiana and beyond.</p><div class="faq-item"><h3>Who is Shot by Jordan Creative Photography?</h3><p>Shot by Jordan Creative Photography is a portrait, wedding, and commercial photography business in DeRidder, Louisiana, owned by photographer Jordan Blanchard. Jordan's style is fun, relaxed, candid, and creative, and everyone is welcome.</p></div><div class="faq-item"><h3>Where are you located, and what areas do you serve?</h3><p>I work from a private studio in DeRidder, Louisiana. The studio address is shared after you book. I also photograph sessions in DeRidder, Leesville, Fort Johnson, Lake Charles, Sulphur, Moss Bluff, Alexandria, Pineville, Lafayette, and East Texas.</p></div><div class="faq-item"><h3>How much does a photo session cost?</h3><p>Portrait sessions start at $125, and overall pricing ranges from $125 to $5,000 depending on the session type and coverage.</p></div><div class="faq-item"><h3>How much does wedding photography cost?</h3><p>Wedding photography starts at $800 and covers courthouse weddings, elopements, intimate weddings, and full-day weddings. Engagement, proposal, bridal, and vow renewal sessions are also available.</p></div><div class="faq-item"><h3>Do you offer any discounts?</h3><p>Yes. 15% off for military members and spouses, first responders, teachers, and returning clients. It applies to Classic and Signature portraits, family sessions, and weddings, and isn't valid on the $125 Mini, Christmas Tree Minis, or other promos. Just mention it when you inquire.</p></div><div class="faq-item"><h3>When are you available for photo sessions?</h3><p>Saturdays from 10 AM to 6 PM and Sundays from 1 PM to 6 PM, by appointment.</p></div><div class="faq-item"><h3>I'm awkward in front of the camera. Do I need posing experience?</h3><p>No posing experience is needed. Jordan guides you the whole time with easy, natural prompts, keeps sessions fun and relaxed, and you're always in control of the pace and comfort level.</p></div><div class="faq-item"><h3>What should we wear for family photos?</h3><p>Choose coordinating (not matching) colors, comfortable clothing, and a little texture or pattern. After booking, you'll get a style guide to help with outfits and locations.</p></div><div class="faq-item"><h3>Can I bring my kids, partner, or pets?</h3><p>Yes. Families of every shape, couples, and pets are all welcome. Jordan is a mom of two little ones and is patient with wiggly kids.</p></div><div class="faq-item"><h3>How do I book a session?</h3><p>Send an inquiry or call (337) 396-5580. A signed contract reserves your date, and weekend dates book first.</p></div><div class="faq-item"><h3>How long does it take to get my photos?</h3><p>Edited photos are delivered in a private online gallery.</p></div><p style="text-align:center;margin-top:24px"><a class="btn" href="https://matriarcheffect.mypixieset.com/contact/" target="_blank" rel="noopener">Ask Jordan</a></p></section></main>
 <footer class="site-footer"><div class="f-name">Shot by Jordan Creative Photography</div>
 DeRidder, Louisiana (private studio, by appointment only)<br>(337) 396-5580 &middot; <a href="mailto:shotbyjordan@outlook.com">shotbyjordan@outlook.com</a><br>Saturday 10 AM&ndash;6 PM &middot; Sunday 1 PM&ndash;6 PM (by appointment)<br><br>&copy; 2026 Shot by Jordan Creative Photography</footer>
+<aside class="chat-bubble" id="chat-bubble">
+  <div class="chat-bubble-panel" id="chat-bubble-panel" role="dialog" aria-labelledby="chat-bubble-title" aria-modal="true" hidden>
+    <button type="button" class="chat-bubble-close" id="chat-bubble-close" aria-label="Close message options">&times;</button>
+    <p class="chat-bubble-lead" id="chat-bubble-title">Have a date or a session in mind? I&rsquo;d love to hear from you.</p>
+    <a class="chat-bubble-link" href="https://m.me/Babecaveshotbyjordan" target="_blank" rel="noopener">Message on Facebook</a>
+    <a class="chat-bubble-link" href="sms:+13373965580">Text Jordan</a>
+    <a class="chat-bubble-link" href="https://matriarcheffect.mypixieset.com/contact/" target="_blank" rel="noopener">Contact form</a>
+  </div>
+  <button type="button" class="chat-bubble-btn" id="chat-bubble-btn" aria-label="Send Jordan a message" aria-expanded="false" aria-controls="chat-bubble-panel">
+    <span class="chat-bubble-sparkle" aria-hidden="true"></span>
+    <span class="chat-bubble-sparkle chat-bubble-sparkle-2" aria-hidden="true"></span>
+    <svg class="chat-bubble-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="#fff" d="M3 4.5A2.5 2.5 0 0 1 5.5 2h13A2.5 2.5 0 0 1 21 4.5v9A2.5 2.5 0 0 1 18.5 16H9l-4.2 3.15c-.7.53-1.8.03-1.8-.8V4.5z"/><circle cx="8.2" cy="9.4" r="1.2" fill="#111"/><circle cx="12" cy="9.4" r="1.2" fill="#111"/><circle cx="15.8" cy="9.4" r="1.2" fill="#111"/></svg>
+  </button>
+</aside>
+<script>
+(function(){
+  var root=document.getElementById('chat-bubble');
+  if(!root) return;
+  var btn=document.getElementById('chat-bubble-btn');
+  var panel=document.getElementById('chat-bubble-panel');
+  var closer=document.getElementById('chat-bubble-close');
+  function isOpen(){ return !panel.hasAttribute('hidden'); }
+  function open(){
+    panel.removeAttribute('hidden');
+    btn.setAttribute('aria-expanded','true');
+    root.classList.add('is-open');
+    closer.focus();
+  }
+  function shut(){
+    if(!isOpen()) return;
+    panel.setAttribute('hidden','');
+    btn.setAttribute('aria-expanded','false');
+    root.classList.remove('is-open');
+    btn.focus();
+  }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); isOpen()?shut():open(); });
+  closer.addEventListener('click', function(e){ e.stopPropagation(); shut(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') shut(); });
+  document.addEventListener('click', function(e){ if(!root.contains(e.target)) shut(); });
+})();
+</script>
+
 </body></html>
