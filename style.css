@@ -242,7 +242,7 @@ a{color:inherit}
 }
 
 /* Jordan's wedding collage banner — full width, never cropped */
-.wedding-banner{width:100%;background:#161616;line-height:0}
+.wedding-banner{width:100%;max-width:none;margin:0;padding:0;background:#161616;line-height:0}
 .wedding-banner picture,.wedding-banner img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
 
 /* Boudoir page hero + gallery — these images are used only here */
