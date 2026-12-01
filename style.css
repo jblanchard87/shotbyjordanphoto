@@ -1,5 +1,5 @@
 /* Layout/style modeled on a reference Wix site; content = Shot by Jordan */
-:root{--pink:#FF5E9C;--pink-top:#FF8DB9;--pink-dk:#E0447F;--pink-lt:#FF9EC3;--blush:#FFD6E6;--blush2:#FFF0F5;--mauve:#BF7E8F;--mauve-dk:#9A5468;--plum:#3A1622;--plum-deep:#2A1019;--char:#292929;--char2:#232323;--ink:#262626}
+:root{--pink:#FF5E9C;--pink-top:#FF8DB9;--pink-dk:#E0447F;--pink-lt:#FF9EC3;--blush:#FFD6E6;--blush2:#FFF0F5;--mauve:#BF7E8F;--mauve-dk:#9A5468;--plum:#000;--plum-deep:#000;--char:#292929;--char2:#232323;--ink:#262626}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--char);color:#fff;font-family:'Josefin Sans',sans-serif;font-weight:300;line-height:1.45}
@@ -249,7 +249,7 @@ a{color:inherit}
 .teen-intro-copy h1{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(32px,5vw,56px);color:var(--plum);line-height:1.1;margin:0 0 14px}
 .teen-intro-copy p{font-family:'Josefin Sans',sans-serif;font-weight:300;font-size:clamp(16px,2vw,22px);color:var(--plum);line-height:1.4;margin:0 0 10px}
 .teen-collage{max-width:1100px;margin:0 auto;padding:18px 18px 10px}
-.teen-collage figure{margin:0;background:#3A1622}
+.teen-collage figure{margin:0;background:#000}
 .teen-collage img{width:100%;height:100%;object-fit:cover;display:block}
 .teen-row-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
 .teen-row-2 .land{height:300px}
@@ -323,7 +323,7 @@ a{color:inherit}
   max-width:55.859375cqw; /* 715 */
 }
 .teen-collage{padding:3.125cqw;display:flex;flex-direction:column;max-width:none;width:100%;margin:0} /* 40 */
-.teen-collage figure{margin:0;height:100%;overflow:hidden;background:#3A1622}
+.teen-collage figure{margin:0;height:100%;overflow:hidden;background:#000}
 .teen-collage img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .teen-r1{display:grid;grid-template-columns:581fr 579fr;gap:3.125cqw;height:36.71875cqw} /* 40, 470 */
 .teen-r2{display:grid;grid-template-columns:290fr 870fr;gap:3.125cqw;height:46.40625cqw;margin-top:3.515625cqw} /* 45 */
