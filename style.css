@@ -675,8 +675,8 @@ body.page-home::before{
   z-index:-1;
   pointer-events:none;
   background-color:var(--char);
-  background-image:url("img/home-leopard-bg.jpg");
-  background-image:image-set(url("img/home-leopard-bg.webp") type("image/webp"), url("img/home-leopard-bg.jpg") type("image/jpeg"));
+  background-image:url("img/home-leopard-bg-wide.jpg");
+  background-image:image-set(url("img/home-leopard-bg-wide.webp") type("image/webp"), url("img/home-leopard-bg-wide.jpg") type("image/jpeg"));
   background-size:cover;
   background-position:center top;
   background-repeat:no-repeat;
@@ -700,3 +700,10 @@ body.page-home .site-footer{
   color:#e8d6de;
 }
 body.page-home .site-footer a{color:#fff}
+
+@media (max-width:700px){
+  body.page-home::before{
+    background-image:url("img/home-leopard-bg-m.jpg");
+    background-image:image-set(url("img/home-leopard-bg-m.webp") type("image/webp"), url("img/home-leopard-bg-m.jpg") type("image/jpeg"));
+  }
+}
