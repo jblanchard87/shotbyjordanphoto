@@ -659,3 +659,44 @@ a{color:inherit}
   .svc-facts{width:100%}
   .svc-facts span{flex:1 1 auto}
 }
+
+
+/* Home page only: leopard fur fills the dark area below the pink header.
+   A fixed viewport layer (not background-attachment) keeps cover sized to the
+   screen so the fur stays sharp on long pages and on mobile. */
+body.page-home{
+  background-color:var(--char);
+  isolation:isolate;
+}
+body.page-home::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background-color:var(--char);
+  background-image:url("img/home-leopard-bg.jpg");
+  background-image:image-set(url("img/home-leopard-bg.webp") type("image/webp"), url("img/home-leopard-bg.jpg") type("image/jpeg"));
+  background-size:cover;
+  background-position:center top;
+  background-repeat:no-repeat;
+}
+body.page-home .forest,
+body.page-home .site-socials,
+body.page-home .site-footer{
+  background:transparent;
+}
+body.page-home .site-socials svg{
+  filter:drop-shadow(0 1px 3px rgba(0,0,0,.85));
+}
+body.page-home .home-copy{
+  background:rgba(18,18,18,.76);
+  padding:18px 22px 14px;
+  color:#ffe9f2;
+}
+body.page-home .site-footer{
+  background:rgba(18,18,18,.82);
+  border-top:1px solid rgba(255,255,255,.12);
+  color:#e8d6de;
+}
+body.page-home .site-footer a{color:#fff}
