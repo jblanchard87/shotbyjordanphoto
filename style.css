@@ -707,3 +707,20 @@ body.page-home .site-footer a{color:#fff}
     background-image:image-set(url("img/home-leopard-bg-m.webp") type("image/webp"), url("img/home-leopard-bg-m.jpg") type("image/jpeg"));
   }
 }
+
+/* Dec 9 2026 weekly ship: header call line, area links, inquiry form */
+.hdr-call{margin:10px 0 0;text-align:center;font-family:'Josefin Sans',sans-serif;font-size:17px;color:#000}
+.hdr-call a{color:#000;font-weight:400;text-decoration:underline;text-underline-offset:3px}
+.site-footer a[href^="tel:"]{color:inherit}
+.site-footer .f-areas{margin-top:4px}
+.site-footer .f-areas a{color:var(--pink-lt)}
+.inq-wrap{display:flex;flex-direction:column;align-items:center}
+.inq-wrap .form-box{margin:0 auto}
+.inq-wrap h2{text-align:center}
+.form-box.inq label.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.form-box.inq select{text-align-last:center}
+.text-page a{color:var(--pink-lt)}
+.text-page a.btn{color:#000}
+.text-page .nap{border-top:1px solid #333;margin-top:34px;padding-top:6px}
+.text-page h3{font-family:'Overlock',sans-serif;font-size:22px;color:var(--pink-lt);margin:22px 0 6px}
+.text-page em{color:inherit}
